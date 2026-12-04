@@ -1,5 +1,5 @@
 x-backend-env: &backend-env
-  NODE_ENV: development
+  NODE_ENV: production
   PORT: "3000"
   DB_HOST: postgres
   DB_PORT: "5432"
